@@ -9,7 +9,7 @@ description = "A minimal REST API framework using simple Python function decorat
 readme = "README.md"
 license = { text = "MIT" }
 authors = [
-  { name = "Sai Sarthak Sadangi", email = "your_email@example.com" }
+  { name = "Sai Sarthak Sadangi", email = "saisarthaksadangi@gmail.com.com" }
 ]
 requires-python = ">=3.8"
 dependencies = []
